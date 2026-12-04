@@ -26,7 +26,8 @@
     "default_route_long_name_enabled": true,
     "direction_splitter_disabled_until": {
         "2": "20271117",
-        "6": "20271117"
+        "6": "20271117",
+        "602": "20271204"
     },
     "direction_finder_enabled": true,
     "direction_headsign_cleaners": [
